@@ -120,7 +120,7 @@ So, having all these things considered, how do we define death? Since we're work
 ```
 
 
-## Reductionist Detection
+## Reductionistic definition and detection
 Now, obviously, constantly surveying the environment for complex event patterns is costly. It is a task as complex as general purpose computer vision for self-driving cars. Hence, since we have complete control of the world simulation, we can reduce the problem by just emitting and detecting the emitted event:
 ```js
 ##death = ?.Events::Death
